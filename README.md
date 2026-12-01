@@ -1,25 +1,71 @@
-<img align="center">![Essam Felemban](https://user-images.githubusercontent.com/67069594/170029686-66f6d532-2c14-4d8b-9253-ea0b12e8ceb1.png)</img>
+# IT Ticketing System — Node.js + Express + MySQL
 
-<h1 align="center">Hi 👋, I'm Essam Felemban</h1>
-<h3 align="center">I'm Computer Science Student and developer.</h3>
+This project converts the browser-only demo into a multi-user web application. The existing dashboard design is retained, while accounts, tickets and activity records are stored centrally in MySQL.
 
- 🔭 I'm currently working on **Web Devolving**
- 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/https://twitter.com/felembanessam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://twitter.com/EssamFelemban" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/essamfelemban" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/essamfelemban" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/essam_felemban/?hl=en" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/essam_felemban/?hl=en" height="30" width="40" /></a>
-</p>
+## Requirements
+- Windows 10/11
+- Node.js 20 LTS or newer
+- MySQL 8.x (MySQL Community Server or XAMPP with MySQL/MariaDB)
+- Visual Studio Code (recommended)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img> src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a 
- href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## 1. Create the database
+1. Start MySQL.
+2. Open MySQL Workbench or phpMyAdmin.
+3. Run all statements in `schema.sql`.
 
- 
+## 2. Configure the application
+1. Open this folder in VS Code.
+2. Copy `.env.example` and rename the copy to `.env`.
+3. Update `DB_USER` and `DB_PASSWORD` to match your local MySQL account.
+4. Replace `SESSION_SECRET` with a long random secret.
 
-https://github.com/user-attachments/assets/01816eec-975f-4de2-8124-656d9a62ee29
+## 3. Install and run
+Open Terminal in the project folder:
 
+```bash
+npm install
+npm start
+```
 
+Then open **http://localhost:3000** in your browser.
 
+For development with automatic restart:
 
+```bash
+npm run dev
+```
+
+## 4. Create an administrator
+1. Register a normal account in the app.
+2. In the project terminal, run (replace with the registered email):
+
+```bash
+npm run create-admin -- admin@company.com
+```
+
+3. Log out and log in again. The account will now have the Admin role.
+
+To grant IT Support instead, run this SQL in MySQL:
+
+```sql
+USE itsm_ticketing;
+UPDATE users SET role='support' WHERE email='support@company.com';
+```
+
+New registrations are always Employee by default. Never allow public registration to choose an elevated role.
+
+## Roles
+- **Employee:** create tickets, see their own tickets, edit their own open tickets and close them.
+- **IT Support:** see all tickets, assign tickets, update priority/status and activity.
+- **Admin:** IT Support permissions plus the ability to manage account roles through the admin API.
+
+## Network access (LAN)
+For testing from another PC on the same trusted network, run the server on the host PC and browse to `http://HOST-PC-IP:3000`. Allow inbound TCP port 3000 in Windows Firewall only on the Private network profile. The server binds to `0.0.0.0` for LAN testing.
+
+Do not expose this development deployment to the public internet. For company production use, ask IT/Infrastructure to provide HTTPS, a managed database, backups, restricted network access, a strong session secret, account approval policy, and operational monitoring. Consider adding CSRF protection, rate limiting, email verification/password reset, audit retention, and a reverse proxy before production.
+
+## Notes
+- The browser communicates with `/api`; passwords are hashed with bcrypt and sessions are stored in MySQL.
+- This version implements registration/login, ticket create/edit/close, employee scoping, IT assignment/status updates, and activity logs.
+- Legacy Problem/Change register forms and the old local-only support directory are intentionally hidden/disabled; they have not yet been migrated to MySQL.
+- Existing demo tickets in browser LocalStorage are not automatically imported. Export them from the old demo first if you need to retain them.
